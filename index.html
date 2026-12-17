@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>News Desk</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="apple-mobile-web-app-title" content="News Desk">
+<meta name="claude:search" content="A personal, filtered news page refreshed three times a day. It groups short, calm summaries of headlines into sections such as sports, local, national and world, faith, AI and tech, and security, each linking to a free source. Styled like a clean newspaper front page with section links at the top.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#121417,#eef0f3);--mute:light-dark(#5b616b,#a3aab5);--line:light-dark(#e3e5e8,#262b33);--acc:light-dark(#c1121f,#ff6b6b);--chip:light-dark(#f3f4f6,#1a1f27)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;margin:0;line-height:1.1}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
+.scroll{overflow-x:auto}html{scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+header{border-bottom:3px double var(--ink);padding:22px 0 14px}
+header h1{font-size:clamp(36px,8vw,52px);font-weight:700}
+.meta{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--mute);font-size:14px;margin-top:8px}
+.meta b{color:var(--acc);font-weight:600}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:2}
+nav .scroll{display:flex;gap:8px;padding:10px 0}
+nav a{flex:none;text-decoration:none;font-size:14px;padding:8px 14px;border-radius:999px;background:var(--chip);min-height:36px}
+</style>
+<header class="wrap">
+  <h1>News Desk</h1>
+  <div class="meta"><span id="ed">Loading…</span><span id="flt"></span></div>
+</header>
+<nav><div class="wrap scroll" id="nav"></div></nav>
+
+<style>
+#lead{padding:22px 0 6px;border-bottom:1px solid var(--line)}
+#lead .k{color:var(--acc);font-size:13px;font-weight:600}
+#lead h2{font-size:clamp(28px,6vw,42px);margin:6px 0 10px}
+#lead p{font-size:18px;margin:0 0 8px;max-width:68ch}
+section{padding:22px 0 8px;border-bottom:1px solid var(--line)}
+section>h2{font-size:26px;margin-bottom:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:0 28px}
+article{padding:14px 0;border-top:1px solid var(--line)}
+article h3{font-size:20px;font-weight:500;margin-bottom:6px}
+article h3 a{text-decoration:none}
+article h3 a:hover,article h3 a:focus-visible{text-decoration:underline;text-decoration-color:var(--acc)}
+article p{margin:0 0 6px;color:var(--ink)}
+.src{font-size:13px;color:var(--mute)}
+.quiet{color:var(--mute);font-style:italic;padding:12px 0}
+footer{padding:22px 0 40px;color:var(--mute);font-size:14px}
+</style>
+<main class="wrap">
+  <div id="lead"></div>
+  <div id="secs"></div>
+</main>
+<footer class="wrap" id="foot"></footer>
+
+<script>
+fetch('news.json?t='+Date.now()).then(r=>r.json()).then(d=>{
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const t = new Date(d.updated);
+  const when = t.toLocaleString('en-US',{weekday:'long',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'});
+  document.getElementById('ed').innerHTML = '<b>' + esc(d.edition) + ' edition</b> · Updated ' + esc(when);
+  document.getElementById('flt').textContent = d.filtered + ' stories filtered out · paywalled sites skipped';
+  const L = d.lead;
+  document.getElementById('lead').innerHTML = '<div class="k">' + esc(L.kicker) + '</div><h2><a href="' + esc(L.url) + '" style="text-decoration:none">' + esc(L.title) + '</a></h2><p>' + esc(L.summary) + '</p><div class="src">' + esc(L.source) + ' · ' + esc(L.date) + '</div>';
+  document.getElementById('nav').innerHTML = d.sections.map(s => '<a href="#' + esc(s.id) + '">' + esc(s.name) + '</a>').join('');
+  const card = i => '<article><h3><a href="' + esc(i.url) + '">' + esc(i.title) + '</a></h3><p>' + esc(i.summary) + '</p><div class="src">' + esc(i.source) + ' · ' + esc(i.date) + '</div></article>';
+  document.getElementById('secs').innerHTML = d.sections.map(s =>
+    '<section id="' + esc(s.id) + '"><h2>' + esc(s.name) + '</h2><div class="grid">' + s.items.map(card).join('') + '</div>' +
+    (s.quiet ? '<div class="quiet">' + esc(s.quiet) + '</div>' : '') + '</section>').join('');
+  document.getElementById('foot').textContent = 'Refreshes around 6:45 AM, 12:45 PM and 6:45 PM. Summaries are written fresh from free sources; tap a headline to read the full story.';
+  addEventListener('claude:export', e => e.detail.setRows('#secs', d.sections.flatMap(s => s.items.map(i => ({Section:s.name, Headline:i.title, Summary:i.summary, Source:i.source, Date:i.date, Link:i.url})))));
+}).catch(()=>{document.getElementById('ed').textContent='Could not load the news. Pull to refresh.'});
+</script>
+</body>
+</html>
