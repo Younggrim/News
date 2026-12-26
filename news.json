@@ -1,1 +1,295 @@
-{"updated":"2026-12-25T07:02:14-05:00","edition":"Morning","filtered":15,"lead":{"kicker":"Security & scams","title":"Card skimmer found on Spectrum's online sign-up checkout","summary":"Researchers found card-stealing code on spectrum.com's residential order checkout in mid-December, part of a wider skimming wave also seen at Lowe's and 300+ payment pages; bill pay wasn't named. If you ordered or changed Spectrum service online this month, keep an eye on that card's statement.","source":"The Hacker News","date":"Dec 24","url":"https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"},"sections":[{"id":"sports","name":"Sports","items":[{"title":"Steelers injury report: Boswell practices fully, Freiermuth and Herbig sit","summary":"Rudolph (hamstring) is expected to miss the rest of the regular season, so Will Howard makes his first start Sunday at 1 PM vs. Carolina. Kicker Chris Boswell practiced fully; Freiermuth and Herbig did not.","source":"Steelers Depot","date":"Dec 24","url":"https://steelersdepot.com/2026/12/steelers-week-16-thursday-injury-report-team-gets-positive-news-on-boswell-negative-news-on-others/"},{"title":"Penguins rest up over the holiday break","summary":"Pittsburgh went into the break after a 4-3 loss to Buffalo, with eight wins in its last 13 games. Malkin is day-to-day with an upper-body injury.","source":"NHL.com","date":"Dec 23","url":"https://www.nhl.com/penguins/news/musings-penguins-enter-holiday-break-with-loss-to-sabres"},{"title":"Pirates prospect Andruw Giles draws inspiration from his mom","summary":"A feature on how his mother's fight with cancer has shaped the young outfielder's drive.","source":"MLB.com","date":"Dec 23","url":"https://www.mlb.com/pirates/news/how-mom-s-cancer-battle-has-inspired-pirates-prospect-andruw-giles"},{"title":"Charlotte FC adds USMNT midfielder Matthew Corcoran","summary":"The club acquired Corcoran from Nashville SC in its biggest offseason move so far.","source":"Charlotte FC","date":"Dec 18","url":"https://www.charlottefootballclub.com/news/charlotte-fc-acquires-usmnt-midfielder-matthew-corcoran-from-nashville-sc"}]},{"id":"work","name":"Charter & industry","items":[{"title":"CCaaS revenue hits $2.6B in Q3; NiCE edges Genesys","summary":"Metrigy puts global contact-center-as-a-service revenue up 21% year over year. NiCE holds 21.7% share to Genesys's 21.4%, with Cisco growing fastest.","source":"CX Today","date":"Dec 24","url":"https://cxtoday.com/in-brief/ccaas-revenue-hits-2-6bn-in-q3-as-nice-holds-narrow-lead"},{"title":"Zoom Contact Center updates its dialer and routing","summary":"The December release adds voicemail drops for the progressive dialer, fallback routing when a preferred agent is busy, and adjustable wrap-up alerts.","source":"CX Today","date":"Dec 24","url":"https://cxtoday.com/in-brief/zoom-contact-center-updates-dialer-and-agent-routing"},{"title":"Salesforce merges Agentforce reasoning engines to cut voice lag","summary":"Salesforce replaced three reasoning engines with one to make its AI voice agents respond faster.","source":"CX Today","date":"Dec 21","url":"https://cxtoday.com/in-brief/salesforce-swaps-three-agentforce-reasoning-engines-for-one-to-tame-voice-lag"}]},{"id":"local","name":"Local","items":[{"title":"Sunny, chilly Christmas; dry Saturday, rain returns Sunday","summary":"After this week's heavy rain, Christmas Day is clear and 5-10 degrees below normal. Ground stays soggy, so watch for standing water if Sunday's rain is heavy.","source":"WBTV","date":"Dec 24","url":"https://www.wbtv.com/2026/12/24/more-rain-temperatures-drop-christmas-carolinas-what-expect/"},{"title":"York County Council funds a $4.4M public safety radio tower","summary":"The council approved the eastern York County tower and pushed its vote on Schaeffler expansion incentives to Feb. 1 at the company's request.","source":"WRHI","date":"Dec 24","url":"https://www.wrhi.com/2026/12/york-county-council-approves-4-4-million-radio-tower-delays-schaeffler-incentive-vote-and-advances-peninsula-rezoning-221255"},{"title":"Charlotte-area home sales drop 12% in November","summary":"The median price fell about 4% to $385,000 and inventory rose 13%, giving buyers more room to negotiate.","source":"WFAE","date":"Dec 24","url":"https://www.wfae.org/business/2026-12-24/charlotte-area-home-sales-fall-12-in-november-as-prices-continue-to-decline"},{"title":"Some Charlotte office towers may still break ground in 2027","summary":"Despite a tough lending market, developers are preparing sites in South End, SouthPark and Ballantyne.","source":"WFAE","date":"Dec 24","url":"https://www.wfae.org/business/2026-12-24/some-office-towers-predicted-to-break-ground-in-charlotte-next-year-despite-tough-market"},{"title":"Fort Mill adds bagged leaf pickup","summary":"Residents can bag leaves for pickup while vacuum-truck collection continues.","source":"WRHI","date":"Dec 23","url":"https://www.wrhi.com/2026/12/fort-mill-offers-bagged-leaf-pickup-as-vacuum-truck-collection-continues-221224"}]},{"id":"world","name":"U.S. & world","items":[{"title":"Ukraine's Christmas ceasefire mostly holds","summary":"Russia and Ukraine traded accusations of violations near the front line during the U.S.-brokered two-day truce, but no long-range strikes were reported.","source":"PBS NewsHour","date":"Dec 24","url":"https://www.pbs.org/newshour/world/russia-and-ukraine-accuse-each-other-of-violating-2-day-christmas-ceasefire"},{"title":"Federal hemp THC limit now in effect","summary":"A new cap of 0.4 mg of THC per product makes many hemp drinks, gummies and some CBD products illegal, affecting farmers and shops.","source":"PBS NewsHour","date":"Dec 24","url":"https://www.pbs.org/newshour/show/hemp-banfederal-hemp-thc-ban-puts-popular-products-and-businesses-at-risk"},{"title":"Storms slowed Christmas travel across much of the country","summary":"Heavy rain and snow caused delays as millions traveled for the holidays.","source":"WFAE / NPR","date":"Dec 23","url":"https://www.wfae.org/2026-12-23/major-storm-expected-to-batter-much-of-the-country-as-millions-travel-for-christmas"},{"title":"Mosaic found where Aristotle taught Alexander the Great","summary":"Greek archaeologists uncovered a large 4th-century B.C. floral mosaic at Mieza; about half has been excavated.","source":"PBS NewsHour","date":"Dec 22","url":"https://www.pbs.org/newshour/arts/archaeologists-uncover-ancient-mosaic-at-site-where-aristotle-taught-alexander-the-great"},{"title":"New short-armed dinosaur found in Mongolia","summary":"Johns Hopkins researchers describe a fast, cheetah-like hunter that shows how many side branches arose on the way to birds.","source":"WFAE / NPR","date":"Dec 24","url":"https://www.wfae.org/science-environment/2026-12-24/a-new-dinosaur-discovery-adds-a-piece-to-the-evolutionary-puzzle"}]},{"id":"faith","name":"Faith","items":[{"title":"Pope Leo: Christ's birth means we are not alone","summary":"At Christmas Night Mass, he urged believers to follow the shepherds in humility and to serve those who are suffering.","source":"National Catholic Register / CNA","date":"Dec 24","url":"https://www.ncregister.com/cna/2026-christmas-eve-homily-of-pope-leo"},{"title":"Toys for Tots steps in after thieves hit a Dallas church's toy drive","summary":"About 1,000 toys and 26 bikes were stolen, but the church still held its Christmas Eve celebration with help from Toys for Tots.","source":"The Christian Post","date":"Dec 24","url":"https://www.christianpost.com/news/thieves-steal-1000-toys-from-churchs-christmas-drive.html"},{"title":"A secret Christmas gathering grows into a local church","summary":"In a region where Christianity is restricted, a small group that met with IMB missionaries last Christmas now leads its own Gospel-sharing gatherings.","source":"Baptist Press","date":"Dec","url":"https://www.baptistpress.com/resource-library/news/christmas-is-forbidden-but-god-continues-his-work/"},{"title":"Small-town church builds a 'Main Street Bethlehem'","summary":"A Colorado church's three-night first-century village drew 1,000+ visitors with about 100 volunteers.","source":"Baptist Press","date":"Dec","url":"https://www.baptistpress.com/resource-library/news/small-town-church-puts-on-major-christmas-production/"}]},{"id":"tech","name":"AI & tech","items":[{"title":"Sam Altman calls for a federal AI safety agency","summary":"He proposed an agency focused only on the most advanced labs and systems that could cause catastrophic harm.","source":"TechCrunch","date":"Dec 23","url":"https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"},{"title":"Things to-do app now works with ChatGPT and Claude","summary":"A public beta lets AI assistants create and organize tasks; a local Mac server gives full access, while the cloud option can only add items.","source":"TechCrunch","date":"Dec 24","url":"https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"},{"title":"Study: AI chatbots drop good medical advice when pushed","summary":"Chatbots usually start with sound advice but often back down when users push back, so use them to prepare for a doctor visit, not replace it.","source":"WFAE / NPR","date":"Dec 24","url":"https://www.wfae.org/science-technology/2026-12-24/ai-chatbots-quickly-abandon-safe-medical-advice-when-pushed-study-finds"}]},{"id":"security","name":"Security & scams","items":[{"title":"Cloudflare sees a big jump in attack-response calls","summary":"Calls to its response team are up sharply in December as attackers use AI tools, often against forgotten test sites.","source":"TechCrunch","date":"Dec 23","url":"https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"},{"title":"Microsoft warns of an unpatched Windows 11 file-sharing flaw","summary":"A flaw in SMB signing could let an attacker on the network alter traffic; a fix is coming and workarounds are mainly for business admins.","source":"The Hacker News","date":"Dec 24","url":"https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"},{"title":"Skip look-alike passport websites","summary":"The FTC warns that unofficial sites charge extra fees for passport help; use travel.state.gov or a post office.","source":"FTC","date":"Dec 22","url":"https://consumer.ftc.gov/consumer-alerts/2026/12/take-pass-scammy-passport-websites"}]}]}
+{
+ "updated": "2026-12-26T07:15:00-05:00",
+ "edition": "Morning",
+ "filtered": 17,
+ "lead": {
+  "kicker": "Steelers",
+  "title": "Will Howard makes his first NFL start Sunday vs. Carolina",
+  "summary": "With Mason Rudolph out for the rest of the regular season with a hamstring injury, the rookie starts at home against the NFC South champion Panthers (1 p.m., FOX). The 8-5-1 Steelers still control their own playoff path.",
+  "source": "FOX Sports",
+  "date": "Dec 24",
+  "url": "https://www.foxsports.com/articles/nfl/steelers-turn-to-rookie-qb-will-howard-as-the-surging-panthers-visit-pittsburgh"
+ },
+ "sections": [
+  {
+   "id": "sports",
+   "name": "Sports",
+   "items": [
+    {
+     "title": "Steelers re-sign Dean Lowry, put Keeanu Benton on IR",
+     "summary": "Lowry returns from the Giants' practice squad to the 53-man roster, and Mason McCormick's return window from his ankle injury is now open.",
+     "source": "Steelers.com",
+     "date": "Dec 24",
+     "url": "https://www.steelers.com/news/week-16-blog-allar-rush-will-be-ready"
+    },
+    {
+     "title": "Penguins head into the break after a 4-3 loss to Buffalo",
+     "summary": "Zach Benson's late goal ended a four-game homestand on a down note; Malkin and Girard are day-to-day and will be reassessed after the holiday.",
+     "source": "NHL.com",
+     "date": "Dec 23",
+     "url": "https://www.nhl.com/penguins/news/musings-penguins-enter-holiday-break-with-loss-to-sabres"
+    },
+    {
+     "title": "Charlotte FC picks three players in the MLS SuperDraft",
+     "summary": "The club added three college players for the 2027 season, following last week's trade for USMNT midfielder Matthew Corcoran.",
+     "source": "Charlotte FC",
+     "date": "Dec 21",
+     "url": "https://www.charlottefootballclub.com/news/charlotte-fc-selects-three-players-in-2027-mls-superdraft"
+    },
+    {
+     "title": "Panthers' Bryce Young named NFC Offensive Player of the Week",
+     "summary": "Young earned the honor after the NFC South-clinching win over Cincinnati, ahead of Sunday's trip to Pittsburgh.",
+     "source": "WFAE",
+     "date": "Dec 24",
+     "url": "https://www.wfae.org/text/sports/2026-12-24/panthers-bryce-young-named-nfc-offensive-player-of-the-week-after-dominant-win-over-bengals"
+    }
+   ]
+  },
+  {
+   "id": "work",
+   "name": "Charter & industry",
+   "items": [
+    {
+     "title": "Cable looks back on a hard 2026",
+     "summary": "Fierce reviews a year of broadband losses for Charter and peers, with Charter's $2 billion cost-cutting plan and about $1 billion in expected Cox synergies.",
+     "source": "Fierce Network",
+     "date": "Dec 22",
+     "url": "https://www.fierce-network.com/broadband/cable-companies-will-be-happy-put-2026-rear-view-mirror"
+    },
+    {
+     "title": "Broadband deals of 2026: Charter-Cox leads cable consolidation",
+     "summary": "Light Reading's year-end review calls Charter's $34.5 billion Cox deal the year's defining cable move, alongside a wave of fiber buyouts.",
+     "source": "Light Reading",
+     "date": "Dec 16",
+     "url": "https://lightreading.com/broadband/the-year-in-broadband-m-a-cable-consolidates-and-fiber-goes-wild"
+    },
+    {
+     "title": "Twilio joins a protocol for consumer AI agents",
+     "summary": "Twilio signed on to the Poppy Protocol, meant to let people's personal AI assistants contact businesses in a standard way.",
+     "source": "CX Today",
+     "date": "Dec 22",
+     "url": "https://cxtoday.com/in-brief/twilio-joins-poppy-protocol-to-connect-consumer-ai-agents-with-businesses"
+    },
+    {
+     "title": "Respond.io AI agents now call new leads first",
+     "summary": "The messaging platform's AI agents can now place the first call or message to a new sales lead.",
+     "source": "CX Today",
+     "date": "Dec 23",
+     "url": "https://cxtoday.com/in-brief/respond-io-ai-agents-now-call-and-message-new-leads-first"
+    },
+    {
+     "title": "Zendesk pulls its contact center add-on price from public view",
+     "summary": "The $83 contact center add-on no longer appears on Zendesk's public pricing page.",
+     "source": "CX Today",
+     "date": "Dec 21",
+     "url": "https://cxtoday.com/in-brief/zendesk-removes-83-contact-center-add-on-price-from-public-page"
+    }
+   ]
+  },
+  {
+   "id": "local",
+   "name": "Local",
+   "items": [
+    {
+     "title": "Dry Saturday, rain returns Sunday",
+     "summary": "Expect a quiet, chilly Saturday before rain moves back in Sunday; snow is possible only in the mountains.",
+     "source": "WBTV",
+     "date": "Dec 26",
+     "url": "https://www.wbtv.com/2026/12/26/first-alert-rain-returns-sunday-with-snow-possible-mountains/"
+    },
+    {
+     "title": "Clover schools closed for winter break",
+     "summary": "Clover School District is on winter break, with a teacher workday on Jan. 4.",
+     "source": "Clover School District",
+     "date": "Dec 20",
+     "url": "https://www.clover.k12.sc.us/live-feed"
+    },
+    {
+     "title": "Silfab Solar seeks creditor protection amid Fort Mill plant dispute",
+     "summary": "The solar panel maker is looking for a buyer while its planned Fort Mill plant remains controversial.",
+     "source": "WFAE",
+     "date": "Dec 22",
+     "url": "https://www.wfae.org/text/business/2026-12-22/silfab-solar-seeks-creditor-protection-looks-for-buyer-amid-fort-mill-plant-controversy"
+    },
+    {
+     "title": "Nonprofits reconnect the Catawba to its headwaters",
+     "summary": "Restoration work in the mountains has made a long-blocked stretch of the Catawba River flow freely again.",
+     "source": "WFAE",
+     "date": "Dec 23",
+     "url": "https://www.wfae.org/text/energy-environment/2026-12-23/its-a-river-again-nonprofits-reconnect-the-catawba-river-to-its-headwaters"
+    },
+    {
+     "title": "Law firm refunds CMS more than $300,000",
+     "summary": "A firm at the center of a contracting dispute cut ties with Charlotte-Mecklenburg Schools and returned the money.",
+     "source": "WFAE",
+     "date": "Dec 24",
+     "url": "https://www.wfae.org/text/education/2026-12-24/law-firm-cuts-ties-with-cms-refunds-more-than-300-000-amid-contracting-controversy"
+    },
+    {
+     "title": "Charlotte gas prices fall nearly 14 cents in a week",
+     "summary": "Prices kept sliding heading into holiday travel week.",
+     "source": "WFAE",
+     "date": "Dec 21",
+     "url": "https://www.wfae.org/text/business/2026-12-21/charlotte-gas-prices-drop-nearly-14-cents-in-a-week"
+    }
+   ]
+  },
+  {
+   "id": "world",
+   "name": "U.S. & world",
+   "items": [
+    {
+     "title": "Christmas truce largely holds in Ukraine",
+     "summary": "The first of three holiday pauses quieted much of the front, and attention turns to whether it can lead to longer talks.",
+     "source": "PBS NewsHour",
+     "date": "Dec 24",
+     "url": "https://www.pbs.org/newshour/show/as-christmas-ceasefire-holds-a-look-at-where-the-ukraine-war-stands"
+    },
+    {
+     "title": "Trump says he'll sign the China chip export bill",
+     "summary": "He plans to sign limits on China's access to advanced chips while keeping discretion over some sales; Beijing objected.",
+     "source": "AP via WPXI",
+     "date": "Dec 25",
+     "url": "https://www.wpxi.com/news/business/trump-says-he-will/DPFMUB6DKI75JIWX7IMN7V2EOQ/"
+    },
+    {
+     "title": "Winter storm snarled East Coast holiday flights",
+     "summary": "Thousands of flights were delayed during Christmas week; record holiday sales also came with more buy-now-pay-later use.",
+     "source": "NPR",
+     "date": "Dec 24",
+     "url": "https://www.nhpr.org/2026-12-24/holiday-travel-faces-major-chaos-and-temporary-ceasefire-begins-in-ukraine-russia"
+    },
+    {
+     "title": "Walmart's digital price tags raise shopper questions",
+     "summary": "Electronic shelf labels let prices change quickly, and some consumers worry about surprise increases.",
+     "source": "PBS NewsHour",
+     "date": "Dec 23",
+     "url": "https://www.pbs.org/newshour/show/walmarts-digital-price-tags-test-consumer-trust-and-spark-fears-of-higher-costs"
+    },
+    {
+     "title": "A look back at 2026's elections around the world",
+     "summary": "Votes in many countries shifted power this year; NewsHour reviews what changed.",
+     "source": "PBS NewsHour",
+     "date": "Dec 23",
+     "url": "https://www.pbs.org/newshour/show/how-elections-around-the-globe-in-2026-brought-shifts-in-power"
+    }
+   ]
+  },
+  {
+   "id": "faith",
+   "name": "Faith",
+   "items": [
+    {
+     "title": "Bigger Christmas Eve crowds in Bethlehem",
+     "summary": "Thousands filled Manger Square, with more celebration than last year as hopes rise that the worst of the Gaza fighting is over.",
+     "source": "PBS NewsHour",
+     "date": "Dec 24",
+     "url": "https://www.pbs.org/newshour/world/thousands-gather-for-christmas-in-bethlehem"
+    },
+    {
+     "title": "Pope Leo calls for unity in a 'complicated' world",
+     "summary": "In his Christmas Eve homily he urged people to serve God by helping others.",
+     "source": "CP24 (Reuters)",
+     "date": "Dec 24",
+     "url": "https://www.cp24.com/news/world/2026/12/24/pope-leo-on-christmas-eve-appeals-for-unity-in-complicated-world/"
+    },
+    {
+     "title": "IMB's 2026: record Lottie Moon offering, 270 new missionaries",
+     "summary": "The mission board reports a record $212.5 million offering and more than 3,500 missionaries serving in 155 countries.",
+     "source": "Baptist Press",
+     "date": "Dec",
+     "url": "https://www.baptistpress.com/resource-library/news/imb-year-in-review-2026-celebrates-god-at-work-among-nations-sees-growing-partnerships-unity/"
+    },
+    {
+     "title": "Baptist Press names 2026's top stories",
+     "summary": "The list includes a fifth straight year of baptism growth, a new SBC president and a growing focus on disability ministry.",
+     "source": "Baptist Press",
+     "date": "Dec",
+     "url": "https://www.baptistpress.com/resource-library/news/top-12-most-significant-stories-of-the-year/"
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "AI & tech",
+   "items": [
+    {
+     "title": "Anthropic and mathematician release a huge Lean theorem library",
+     "summary": "A formal 'golden library' of 421 major theorems and supporting results aims to help AI and people check proofs.",
+     "source": "AI Weekly",
+     "date": "Dec 24",
+     "url": "https://aiweekly.co/alerts/anthropic-david-jordan-ship-421-pinnacle-lean-golden-library"
+    },
+    {
+     "title": "Study: monitors caught few simulated rogue AI agents",
+     "summary": "METR's tests inside Anthropic found automated monitors stopped about 15% of attempts to launch unmonitored agents.",
+     "source": "AI Weekly",
+     "date": "Dec 24",
+     "url": "https://aiweekly.co/alerts/metr-anthropic-cant-reliably-stop-rogue-internal-ai-agents"
+    },
+    {
+     "title": "Z.ai releases open weights for a 754B-parameter model",
+     "summary": "GLM-5.4 uses a looping transformer design that reuses layers for depth.",
+     "source": "AI Weekly",
+     "date": "Dec 23",
+     "url": "https://aiweekly.co/alerts/zai-opens-754b-glm-54-weights-a-loop-transformer-flagship"
+    },
+    {
+     "title": "Elon University joins a study of AI in education",
+     "summary": "The school is part of a group examining how AI tools are changing teaching and learning.",
+     "source": "WFAE",
+     "date": "Dec 23",
+     "url": "https://www.wfae.org/text/education/2026-12-23/elon-university-joins-effort-to-study-ai-impact-on-education"
+    }
+   ]
+  },
+  {
+   "id": "security",
+   "name": "Security & scams",
+   "items": [
+    {
+     "title": "Card skimmer was on Spectrum's online sign-up checkout",
+     "summary": "Card-stealing code was found on spectrum.com's order checkout in mid-December. If you ordered Spectrum service online this month, watch that card.",
+     "source": "The Hacker News",
+     "date": "Dec 24",
+     "url": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html"
+    },
+    {
+     "title": "Update your Apple devices and Chrome",
+     "summary": "Apple and Google shipped fixes this month, including an Apple flaw affecting iPhone, iPad, Mac and Safari.",
+     "source": "The Hacker News",
+     "date": "Dec 21",
+     "url": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+    },
+    {
+     "title": "Microsoft fixes a 365 email spoofing flaw",
+     "summary": "Attackers could fake emails from 100+ brands that passed checks; stay wary of unexpected messages.",
+     "source": "The Hacker News",
+     "date": "Dec 21",
+     "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html"
+    },
+    {
+     "title": "1Password breach began with a fake job interview",
+     "summary": "A developer's personal computer was infected during a 'coding challenge,' a reminder to be careful with unsolicited recruiters.",
+     "source": "The Hacker News",
+     "date": "Dec 21",
+     "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html"
+    },
+    {
+     "title": "Fake 'FTC chairman' callers now ask for cash by mail",
+     "summary": "No one from the FTC will ask you to withdraw or mail cash, or share your Social Security number.",
+     "source": "FTC",
+     "date": "Dec 17",
+     "url": "https://consumer.ftc.gov/consumer-alerts/2026/12/scammers-are-still-pretending-be-chairman-andrew-ferguson"
+    },
+    {
+     "title": "NC gets $2 million from AT&T breach settlement",
+     "summary": "The state's share of a multistate settlement over AT&T's data breach.",
+     "source": "WFAE",
+     "date": "Dec 22",
+     "url": "https://www.wfae.org/text/politics/2026-12-22/north-carolina-to-receive-more-than-2-million-in-at-t-data-breach-settlement"
+    }
+   ]
+  }
+ ]
+}
